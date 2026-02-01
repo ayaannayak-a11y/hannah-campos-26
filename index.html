@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>spam virus</title>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./styles.css">
+        
+    </head> 
+    <body>
+        <div class="container">
+            <div class="envlope-wrapper">
+                <div id="envelope" class="close">
+                    <div class="front flap"></div>
+                    <div class="front pocket"></div>
+                    <div class="letter">
+                        <div class="words line1">To: The girl who has made me the happiest person in the world</div>
+                        <div class="words line2">Dear Hannah, Since the day we met you have made me feel so special. I am the luckiest person on earth because I get to call you my beautiful girlfriend and best friend.</div>
+                        <div class="words line3">It is such a blessing to be able to love someone so much that you are a part of me. I want to grow old with you and live life with you.</div>
+                        <div class="words line4">I promise to always be there for you, no matter what. You are my everything. I will love you forever and always.</div>
+                    </div>
+                    <div class="hearts">
+                        <div class="heart a1"></div>
+                        <div class="heart a2"></div>
+                        <div class="heart a3"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="reset">
+                <button id="open">Open</button>
+                <button id="reset">Close</button>
+            </div>
+            <div class="hidden-content" style="display: none;">
+                <h1 class="header_text">Will you be my Valentine?</h1>
+                <div class="gif_container">
+                    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHBpZjdwNzV3NzBxNnV0M3NneDN0NjZjbHpvNTAxMzg2dWw1MDZtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/34UoAM268FUBO/giphy.gif" alt="Together and Forever GIF">
+                </div>
+                <div class="buttons">
+                    <button class="btn" id="yesButton" onclick="nextPage()">Yes</button>
+                    <button class="btn" id="noButton" onmouseover="moveButton()" onclick="moveButton()">No</button>
+                </div>
+            </div>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+            <script>
+                $(document).ready(function() {
+                    $("#open").click(function() {
+                        $("#envelope").removeClass("close").addClass("open");
+                        setTimeout(function() {
+                            $(".hidden-content").fadeIn(1000);
+                        }, 2000); // Show after 2 seconds
+                    });
+                    $("#reset").click(function() {
+                        $("#envelope").removeClass("open").addClass("close");
+                        $(".hidden-content").hide();
+                    });
+                });
+
+                function nextPage() {
+                    window.location.href = "yes.html";
+                }
+                
+                function moveButton() {
+                    var x = Math.random() * (window.innerWidth - document.getElementById('noButton').offsetWidth) - 85;
+                    var y = Math.random() * (window.innerHeight - document.getElementById('noButton').offsetHeight) - 48;
+                    document.getElementById('noButton').style.left = `${x}px`;
+                    document.getElementById('noButton').style.top = `${y}px`;
+                }
+            </script>
+        </div>
+       
+        <!-- Floating elements -->
+        <div class="floating" style="top: 10%; left: 10%;">♥</div>
+        <div class="floating" style="top: 20%; right: 15%;">💋</div>
+        <div class="floating" style="top: 40%; left: 5%;">∞</div>
+        <div class="floating" style="top: 60%; right: 10%;">♥</div>
+        <div class="floating" style="top: 80%; left: 20%;">💋</div>
+        <div class="floating" style="top: 30%; left: 80%;">∞</div>
+        <div class="floating" style="top: 50%; right: 5%;">♥</div>
+        <div class="floating" style="top: 70%; left: 50%;">💋</div>
+        <div class="floating" style="top: 15%; right: 20%;">∞</div>
+        <div class="floating" style="top: 85%; right: 25%;">♥</div>
+       
+        <!-- Flying elements -->
+        <div class="flying" style="top: 5%;">♥</div>
+        <div class="flying" style="top: 15%;">💋</div>
+        <div class="flying" style="top: 25%;">∞</div>
+        <div class="flying" style="top: 35%;">♥</div>
+        <div class="flying" style="top: 45%;">💋</div>
+        <div class="flying" style="top: 55%;">∞</div>
+        <div class="flying" style="top: 65%;">♥</div>
+        <div class="flying" style="top: 75%;">💋</div>
+        <div class="flying" style="top: 85%;">∞</div>
+        <div class="flying" style="top: 95%;">♥</div>
+        <div class="flying" style="top: 10%;">💋</div>
+        <div class="flying" style="top: 20%;">∞</div>
+        <div class="flying" style="top: 30%;">♥</div>
+        <div class="flying" style="top: 40%;">💋</div>
+        <div class="flying" style="top: 50%;">∞</div>
+        <div class="flying" style="top: 60%;">♥</div>
+        <div class="flying" style="top: 70%;">💋</div>
+        <div class="flying" style="top: 80%;">∞</div>
+        <div class="flying" style="top: 90%;">♥</div>
+        <div class="flying" style="top: 12%;">💋</div>
+        <div class="flying" style="top: 22%;">∞</div>
+        <div class="flying" style="top: 32%;">♥</div>
+        <div class="flying" style="top: 42%;">💋</div>
+        <div class="flying" style="top: 52%;">∞</div>
+        <div class="flying" style="top: 62%;">♥</div>
+        <div class="flying" style="top: 72%;">💋</div>
+        <div class="flying" style="top: 82%;">∞</div>
+        <div class="flying" style="top: 92%;">♥</div>
+       
+    </body> 
+</html>

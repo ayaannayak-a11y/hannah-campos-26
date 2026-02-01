@@ -1,0 +1,446 @@
+body {
+    background-color: #F8C8DC; /* Pastel Pink Background */
+    font-family: 'Dancing Script', cursive;
+    overflow-x: hidden;
+}
+
+.container {
+    text-align: center; /* Center the text */
+    padding: 20px;
+}
+
+.header_text {
+    color: #FF2644;
+    margin-bottom: 20px;
+    font-family: 'Fredoka One', sans-serif;
+}
+
+.gif_container {
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    position: relative;
+    z-index: 10;
+}
+
+#yesButton {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#noButton {
+    background-color: #f44336;
+    color: white;
+    position: relative;
+    z-index: 10;
+}
+
+/* Floating elements */
+.floating {
+    position: absolute;
+    font-size: 24px;
+    color: #ff69b4;
+    animation: float 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.floating:nth-child(odd) {
+    animation-duration: 8s;
+    animation-delay: -2s;
+}
+
+.floating:nth-child(even) {
+    animation-duration: 10s;
+    animation-delay: -4s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-20px) translateX(20px) rotate(90deg);
+    }
+    50% {
+        transform: translateY(-40px) translateX(-20px) rotate(180deg);
+    }
+    75% {
+        transform: translateY(-20px) translateX(20px) rotate(270deg);
+    }
+}
+
+/* Flying elements */
+.flying {
+    position: absolute;
+    font-size: 20px;
+    color: #ff1493;
+    left: -50px;
+    animation: flyAcross 15s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flying:nth-child(2n) {
+    animation-duration: 20s;
+    animation-delay: -5s;
+    left: -100px;
+    animation-name: flySquiggly1;
+}
+
+.flying:nth-child(3n) {
+    animation-duration: 25s;
+    animation-delay: -10s;
+    left: -150px;
+    animation-name: flySquiggly2;
+}
+
+.flying:nth-child(4n) {
+    animation-direction: reverse;
+    animation-duration: 18s;
+    left: calc(100vw + 50px);
+    animation-name: flySquiggly3;
+}
+
+@keyframes flyAcross {
+    0% {
+        transform: translateX(-50px) translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateX(20vw) translateY(-30px) rotate(45deg);
+    }
+    50% {
+        transform: translateX(40vw) translateY(20px) rotate(90deg);
+    }
+    75% {
+        transform: translateX(60vw) translateY(-10px) rotate(135deg);
+    }
+    100% {
+        transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(180deg);
+    }
+}
+
+@keyframes flySquiggly1 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(10vw) translateY(10px) rotate(36deg); }
+    20% { transform: translateX(20vw) translateY(-15px) rotate(72deg); }
+    30% { transform: translateX(30vw) translateY(25px) rotate(108deg); }
+    40% { transform: translateX(40vw) translateY(-5px) rotate(144deg); }
+    50% { transform: translateX(50vw) translateY(15px) rotate(180deg); }
+    60% { transform: translateX(60vw) translateY(-20px) rotate(216deg); }
+    70% { transform: translateX(70vw) translateY(10px) rotate(252deg); }
+    80% { transform: translateX(80vw) translateY(-10px) rotate(288deg); }
+    90% { transform: translateX(90vw) translateY(5px) rotate(324deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(360deg); }
+}
+
+@keyframes flySquiggly2 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(8vw) translateY(-20px) rotate(-30deg); }
+    20% { transform: translateX(16vw) translateY(15px) rotate(-60deg); }
+    30% { transform: translateX(24vw) translateY(-10px) rotate(-90deg); }
+    40% { transform: translateX(32vw) translateY(20px) rotate(-120deg); }
+    50% { transform: translateX(40vw) translateY(-5px) rotate(-150deg); }
+    60% { transform: translateX(48vw) translateY(25px) rotate(-180deg); }
+    70% { transform: translateX(56vw) translateY(-15px) rotate(-210deg); }
+    80% { transform: translateX(64vw) translateY(10px) rotate(-240deg); }
+    90% { transform: translateX(72vw) translateY(-25px) rotate(-270deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(-300deg); }
+}
+
+@keyframes flySquiggly3 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(12vw) translateY(20px) rotate(45deg); }
+    20% { transform: translateX(24vw) translateY(-25px) rotate(90deg); }
+    30% { transform: translateX(36vw) translateY(15px) rotate(135deg); }
+    40% { transform: translateX(48vw) translateY(-10px) rotate(180deg); }
+    50% { transform: translateX(60vw) translateY(30px) rotate(225deg); }
+    60% { transform: translateX(72vw) translateY(-20px) rotate(270deg); }
+    70% { transform: translateX(84vw) translateY(5px) rotate(315deg); }
+    80% { transform: translateX(96vw) translateY(-15px) rotate(360deg); }
+    90% { transform: translateX(108vw) translateY(10px) rotate(405deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(450deg); }
+}
+#envelope {
+  position: relative;
+  width: 350px;
+  height: 225px;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  margin-left: auto;
+  margin-right: auto;
+  top: 150px;
+  background-color: #d9534f; /* Warm romantic red */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.front {
+  position: absolute;
+  width: 0;
+  height: 0;
+  z-index: 3;
+}
+
+.flap {
+  border-left: 175px solid transparent;
+  border-right: 175px solid transparent;
+  border-bottom: 102px solid transparent;
+  /* a little smaller */
+  border-top: 123px solid #d9534f; /* Same romantic red */
+  /* a little larger */
+  transform-origin: top;
+  pointer-events: none;
+}
+
+.pocket {
+  border-left: 175px solid #f5a3a2; /* Soft pinkish red for the pocket */
+  border-right: 175px solid #f5a3a2;
+  border-bottom: 113px solid #ff6f61; /* Lighter romantic red */
+  border-top: 113px solid transparent;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+.letter {
+  position: relative;
+  background-color: #fff;
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 98%;
+  top: 1%;
+  border-radius: 6px;
+  box-shadow: 0 2px 26px rgba(0, 0, 0, 0.12);
+  font-family: 'Fredoka One', sans-serif;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.letter:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.words {
+  position: absolute;
+  left: 5%;
+  width: 90%;
+  height: 20%;
+  background-color: transparent;
+  padding: 5px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FF2644;
+}
+
+.words.line1 {
+  top: 5%;
+  font-size: 0.7rem;
+  width: 90%;
+  height: 15%;
+}
+
+.words.line2 {
+  top: 25%;
+  font-size: 0.7rem;
+}
+
+.words.line3 {
+  top: 50%;
+  font-size: 0.7rem;
+}
+
+.words.line4 {
+  top: 75%;
+  font-size: 0.7rem;
+}
+
+.open .flap {
+  transform: rotateX(180deg);
+  transition: transform 0.4s ease, z-index 0.6s;
+  z-index: 1;
+}
+
+.close .flap {
+  transform: rotateX(0deg);
+  transition: transform 0.4s 0.6s ease, z-index 1s;
+  z-index: 5;
+}
+
+.close .letter {
+  transform: translateY(0px);
+  transition: transform 0.4s ease, z-index 1s;
+  z-index: 1;
+}
+
+@keyframes popOut {
+  0% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(100px) scale(1.5); }
+  100% { transform: translateY(2px) scale(1.3); }
+}
+
+.open .letter {
+  animation: popOut 1s ease-out 0.6s forwards;
+  z-index: 3;
+}
+
+.hearts {
+  position: absolute;
+  top: 90px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.heart {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  pointer-events: none;
+}
+
+.heart:before,
+.heart:after {
+  position: absolute;
+  content: "";
+  left: 50px;
+  top: 0;
+  width: 50px;
+  height: 80px;
+  background: #e60073; /* Deep romantic pink */
+  border-radius: 50px 50px 0 0;
+  transform: rotate(-45deg);
+  transform-origin: 0 100%;
+  pointer-events: none;
+}
+
+.heart:after {
+  left: 0;
+  transform: rotate(45deg);
+  transform-origin: 100% 100%;
+}
+
+.close .heart {
+  opacity: 0;
+  -webkit-animation: none;
+  animation: none;
+}
+
+.a1 {
+  left: 20%;
+  transform: scale(0.6);
+  opacity: 1;
+  -webkit-animation: slideUp 4s linear 1, sideSway 2s ease-in-out 4 alternate;
+  -moz-animation: slideUp 4s linear 1, sideSway 2s ease-in-out 4 alternate;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-delay: 0.7s;
+  animation-delay: 0.7s;
+}
+
+.a2 {
+  left: 55%;
+  transform: scale(1);
+  opacity: 1;
+  -webkit-animation: slideUp 5s linear 1, sideSway 4s ease-in-out 2 alternate;
+  -moz-animation: slideUp 5s linear 1, sideSway 4s ease-in-out 2 alternate;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-delay: 0.7s;
+  animation-delay: 0.7s;
+}
+
+.a3 {
+  left: 10%;
+  transform: scale(0.8);
+  opacity: 1;
+  -webkit-animation: slideUp 7s linear 1, sideSway 2s ease-in-out 6 alternate;
+  -moz-animation: slideUp 7s linear 1, sideSway 2s ease-in-out 6 alternate;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-delay: 0.7s;
+  animation-delay: 0.7s;
+}
+
+@-webkit-keyframes slideUp {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: -600px;
+  }
+}
+@keyframes slideUp {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: -600px;
+  }
+}
+@-webkit-keyframes sideSway {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 50px;
+  }
+}
+@keyframes sideSway {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 50px;
+  }
+}
+body {
+  background-color: #f0e6f6; /* Soft lavender for a romantic, dreamy feel */
+}
+
+.envlope-wrapper {
+  height: 600px;
+}
+
+.reset {
+  text-align: center;
+}
+
+.reset button {
+  font-weight: 800;
+  font-style: normal;
+  transition: all 0.1s linear;
+  -webkit-appearance: none;
+  background-color: transparent;
+  border: solid 2px #d9534f;
+  border-radius: 4px;
+  color: #d9534f;
+  display: inline-block;
+  font-size: 14px;
+  text-transform: uppercase;
+  margin: 5px;
+  padding: 10px;
+  line-height: 1em;
+  text-decoration: none;
+  min-width: 120px;
+  cursor: pointer;
+}
+
+.reset button:hover {
+  background-color: #d9534f;
+  color: #fff;
+}

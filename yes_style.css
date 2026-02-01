@@ -1,0 +1,162 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F8C8DC; /* Pastel Pink Background */
+    font-family: 'Dancing Script', cursive;
+    animation: discoBackground 6s infinite ease-in-out;
+}
+
+.header_text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 50px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.gif_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Floating elements */
+.floating {
+    position: absolute;
+    font-size: 24px;
+    color: #ff69b4;
+    animation: float 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.floating:nth-child(odd) {
+    animation-duration: 8s;
+    animation-delay: -2s;
+}
+
+.floating:nth-child(even) {
+    animation-duration: 10s;
+    animation-delay: -4s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-20px) translateX(20px) rotate(90deg);
+    }
+    50% {
+        transform: translateY(-40px) translateX(-20px) rotate(180deg);
+    }
+    75% {
+        transform: translateY(-20px) translateX(20px) rotate(270deg);
+    }
+}
+
+/* Flying elements */
+.flying {
+    position: absolute;
+    font-size: 20px;
+    color: #ff1493;
+    left: -50px;
+    animation: flyAcross 15s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flying:nth-child(2n) {
+    animation-duration: 20s;
+    animation-delay: -5s;
+    left: -100px;
+    animation-name: flySquiggly1;
+}
+
+.flying:nth-child(3n) {
+    animation-duration: 25s;
+    animation-delay: -10s;
+    left: -150px;
+    animation-name: flySquiggly2;
+}
+
+.flying:nth-child(4n) {
+    animation-direction: reverse;
+    animation-duration: 18s;
+    left: calc(100vw + 50px);
+    animation-name: flySquiggly3;
+}
+
+@keyframes flyAcross {
+    0% {
+        transform: translateX(-50px) translateY(0px) rotate(0deg);
+    }
+    25% {
+        transform: translateX(20vw) translateY(-30px) rotate(45deg);
+    }
+    50% {
+        transform: translateX(40vw) translateY(20px) rotate(90deg);
+    }
+    75% {
+        transform: translateX(60vw) translateY(-10px) rotate(135deg);
+    }
+    100% {
+        transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(180deg);
+    }
+}
+
+@keyframes flySquiggly1 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(10vw) translateY(10px) rotate(36deg); }
+    20% { transform: translateX(20vw) translateY(-15px) rotate(72deg); }
+    30% { transform: translateX(30vw) translateY(25px) rotate(108deg); }
+    40% { transform: translateX(40vw) translateY(-5px) rotate(144deg); }
+    50% { transform: translateX(50vw) translateY(15px) rotate(180deg); }
+    60% { transform: translateX(60vw) translateY(-20px) rotate(216deg); }
+    70% { transform: translateX(70vw) translateY(10px) rotate(252deg); }
+    80% { transform: translateX(80vw) translateY(-10px) rotate(288deg); }
+    90% { transform: translateX(90vw) translateY(5px) rotate(324deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(360deg); }
+}
+
+@keyframes flySquiggly2 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(8vw) translateY(-20px) rotate(-30deg); }
+    20% { transform: translateX(16vw) translateY(15px) rotate(-60deg); }
+    30% { transform: translateX(24vw) translateY(-10px) rotate(-90deg); }
+    40% { transform: translateX(32vw) translateY(20px) rotate(-120deg); }
+    50% { transform: translateX(40vw) translateY(-5px) rotate(-150deg); }
+    60% { transform: translateX(48vw) translateY(25px) rotate(-180deg); }
+    70% { transform: translateX(56vw) translateY(-15px) rotate(-210deg); }
+    80% { transform: translateX(64vw) translateY(10px) rotate(-240deg); }
+    90% { transform: translateX(72vw) translateY(-25px) rotate(-270deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(-300deg); }
+}
+
+@keyframes flySquiggly3 {
+    0% { transform: translateX(-50px) translateY(0px) rotate(0deg); }
+    10% { transform: translateX(12vw) translateY(20px) rotate(45deg); }
+    20% { transform: translateX(24vw) translateY(-25px) rotate(90deg); }
+    30% { transform: translateX(36vw) translateY(15px) rotate(135deg); }
+    40% { transform: translateX(48vw) translateY(-10px) rotate(180deg); }
+    50% { transform: translateX(60vw) translateY(30px) rotate(225deg); }
+    60% { transform: translateX(72vw) translateY(-20px) rotate(270deg); }
+    70% { transform: translateX(84vw) translateY(5px) rotate(315deg); }
+    80% { transform: translateX(96vw) translateY(-15px) rotate(360deg); }
+    90% { transform: translateX(108vw) translateY(10px) rotate(405deg); }
+    100% { transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(450deg); }
+}
+
+/* Disco lights */
+@keyframes discoBackground {
+    0% { background-color: #F8C8DC; } /* Pastel Pink */
+    20% { background-color: #E6E6FA; } /* Lavender */
+    40% { background-color: #FFFACD; } /* Lemon Chiffon */
+    60% { background-color: #F0E68C; } /* Khaki */
+    80% { background-color: #DDA0DD; } /* Plum */
+    100% { background-color: #F8C8DC; } /* Back to Pink */
+}
